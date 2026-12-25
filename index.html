@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>CogAIt — From Teaching to Thinking</title>
+<meta name="theme-color" content="#fffef9">
+<meta name="description" content="Explore CogAIt through an interactive classroom story. Design a physics assessment, try guided hints, and see how teachers use evidence of independent thinking.">
+<link rel="icon" href="mark.svg"><link rel="preload" href="story.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="guidance.webp" as="image">
+<link rel="stylesheet" href="style.css"><link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<header><div class="wrap top">
+<button class="brand" data-go="0" aria-label="CogAIt home"><img src="mark.svg" alt="">CogAIt</button>
+<nav id="menu" aria-label="Main">
+<a href="#home">Home</a><a href="#journey">The journey</a><a href="#perspectives">Perspectives</a><a href="#lab-demo">Physics lab</a><a href="#faq">FAQ</a>
+</nav>
+<div class="navGroup">
+<button id="sound" aria-label="Sound off" aria-pressed="false"><span class="wave"><i></i><i></i><i></i><i></i><i></i></span><span id="soundLabel">Sound off</span></button>
+<button id="chapters" class="outline" aria-haspopup="dialog"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6Q7 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14"/></svg><span>Chapters</span></button>
+<button aria-controls="menu" aria-expanded="false" aria-label="Menu" id="toggle"><svg viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M3 19h18"/></svg></button>
+</div>
+</div></header>
+<main id="page"></main>
+<dialog id="map" aria-label="Explore the story"></dialog>
+<script src="story.js"></script>
+<script src="app.js"></script>
+</body></html>
